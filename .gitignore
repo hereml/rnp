@@ -1,0 +1,10 @@
+venv/
+.vscode/
+data/
+__pycache__/
+*.npz
+.DS_Store
+incercare1.py
+rnp_gnn_fairness.py
+results_facebook/
+results_twitter/
